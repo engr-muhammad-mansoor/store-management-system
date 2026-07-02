@@ -94,8 +94,8 @@ Before running this application, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd spring-boot-3-jwt-security-main
+git clone https://github.com/engr-muhammad-mansoor/store-management-system.git
+cd store-management-system
 ```
 
 ### 2. Database Setup
